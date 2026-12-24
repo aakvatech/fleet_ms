@@ -1,0 +1,60 @@
+{
+ "app": "vsd_fleet_ms",
+ "module": "VSD Fleet MS",
+ "name": "Fleet MS",
+ "title": "Fleet MS",
+ "standard": 1,
+ "header_icon": "truck",
+ "modified": "2026-12-24 08:00:00.000000",
+ "items": [
+  {
+   "label": "Home",
+   "link_to": "Fleet MS",
+   "link_type": "Workspace",
+   "type": "Link"
+  },
+  {
+   "label": "Trips",
+   "link_to": "Trips",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Transportation Order",
+   "link_to": "Transportation Order",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Fuel Requests",
+   "link_to": "Fuel Requests",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Requested Payment",
+   "link_to": "Requested Payment",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Tyre Management",
+   "link_to": "Tyre Management",
+   "link_type": "Workspace",
+   "type": "Link"
+  },
+  {
+   "label": "Reports",
+   "link_to": "Trips Report",
+   "link_type": "Report",
+   "type": "Link"
+  },
+  {
+   "label": "Transport Settings",
+   "link_to": "Transport Settings",
+   "link_type": "DocType",
+   "type": "Link"
+  }
+ ],
+ "doctype": "Sidebar"
+}
