@@ -1,0 +1,69 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"heading\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Tyre Management</span>\",\"col\":12}},{\"id\":\"section-1\",\"type\":\"card\",\"data\":{\"card_name\":\"Tyre Operations\",\"col\":4}},{\"id\":\"section-2\",\"type\":\"card\",\"data\":{\"card_name\":\"Tyre Setup\",\"col\":4}}]",
+ "creation": "2026-02-18 12:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "circle-dot",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Tyre Management",
+ "links": [
+  {
+   "label": "Tyre Operations",
+   "link_count": 3,
+   "type": "Card Break"
+  },
+  {
+   "label": "Tyre Movement",
+   "link_to": "Tyre Movement",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Tyre Inspection",
+   "link_to": "Tyre Inspection",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Tyre Ledger",
+   "link_to": "Tyre Ledger",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Tyre Setup",
+   "link_count": 2,
+   "type": "Card Break"
+  },
+  {
+   "label": "Tyre Master",
+   "link_to": "Tyre Master",
+   "link_type": "DocType",
+   "type": "Link"
+  },
+  {
+   "label": "Tyre Position",
+   "link_to": "Tyre Position",
+   "link_type": "DocType",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-24 08:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tyre Management",
+ "name": "Tyre Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Fleet MS",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 25,
+ "shortcuts": [],
+ "title": "Tyre Management"
+}
