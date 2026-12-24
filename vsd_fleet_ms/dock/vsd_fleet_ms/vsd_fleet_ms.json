@@ -1,0 +1,22 @@
+{
+ "doctype": "Dock",
+ "app": "vsd_fleet_ms",
+ "name": "vsd_fleet_ms",
+ "standard": 1,
+ "user": "",
+ "modified": "2026-12-24 10:15:00.000000",
+ "items": [
+  {
+   "title": "Fleet MS",
+   "icon": "truck",
+   "link_type": "Sidebar",
+   "link_to": "Fleet MS"
+  },
+  {
+   "title": "Tyre Management",
+   "icon": "circle-dot",
+   "link_type": "Sidebar",
+   "link_to": "Tyre Management"
+  }
+ ]
+}
