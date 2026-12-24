@@ -27,7 +27,7 @@ jobs:
 
     services:
       mariadb:
-        image: mariadb:10.6
+        image: ${{ contains(fromJSON('["version-16", "version-16-hotfix"]'), github.base_ref || github.ref_name) && 'mariadb:11.8' || 'mariadb:10.6' }}
         env:
           MYSQL_ROOT_PASSWORD: root
         ports:
