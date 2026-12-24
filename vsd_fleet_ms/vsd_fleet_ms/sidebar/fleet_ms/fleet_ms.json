@@ -4,8 +4,8 @@
  "name": "Fleet MS",
  "title": "Fleet MS",
  "standard": 1,
- "header_icon": "truck",
- "modified": "2026-12-24 08:00:00.000000",
+ "header_icon": "fleet-ms-brand",
+ "modified": "2026-12-24 09:30:00.000000",
  "items": [
   {
    "label": "Home",

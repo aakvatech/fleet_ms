@@ -7,7 +7,7 @@
  "doctype": "Workspace",
  "for_user": "",
  "hide_custom": 0,
- "icon": "truck",
+ "icon": "fleet-ms-brand",
  "idx": 0,
  "is_hidden": 0,
  "label": "Fleet MS",
@@ -182,7 +182,7 @@
    "report_ref_doctype": "Trips"
   }
  ],
- "modified": "2026-12-24 08:00:00.000000",
+ "modified": "2026-12-24 09:30:00.000000",
  "modified_by": "Administrator",
  "module": "VSD Fleet MS",
  "name": "Fleet MS",
