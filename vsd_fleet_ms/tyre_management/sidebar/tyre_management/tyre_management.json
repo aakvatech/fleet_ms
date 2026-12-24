@@ -1,0 +1,84 @@
+{
+ "app": "vsd_fleet_ms",
+ "module": "Tyre Management",
+ "name": "Tyre Management",
+ "title": "Tyre Management",
+ "standard": 1,
+ "header_icon": "circle-dot",
+ "modified": "2026-12-24 10:15:00.000000",
+ "items": [
+  {
+   "label": "Home",
+   "link_to": "Tyre Management",
+   "link_type": "Workspace",
+   "type": "Link",
+   "icon": "house",
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Operations",
+   "icon": "circle-dot",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
+  },
+  {
+   "label": "Tyre Movement",
+   "link_to": "Tyre Movement",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Inspection",
+   "link_to": "Tyre Inspection",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Ledger",
+   "link_to": "Tyre Ledger",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Setup",
+   "icon": "settings",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
+  },
+  {
+   "label": "Tyre Master",
+   "link_to": "Tyre Master",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Position",
+   "link_to": "Tyre Position",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  }
+ ],
+ "doctype": "Sidebar"
+}

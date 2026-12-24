@@ -5,55 +5,287 @@
  "title": "Fleet MS",
  "standard": 1,
  "header_icon": "fleet-ms-brand",
- "modified": "2026-12-24 09:30:00.000000",
+ "modified": "2026-12-24 10:15:00.000000",
  "items": [
   {
    "label": "Home",
    "link_to": "Fleet MS",
    "link_type": "Workspace",
-   "type": "Link"
+   "type": "Link",
+   "icon": "house",
+   "indent": 0,
+   "collapsible": 1
   },
   {
-   "label": "Trips",
-   "link_to": "Trips",
+   "label": "Orders and Cargo",
+   "icon": "package",
+   "type": "Section Break",
    "link_type": "DocType",
-   "type": "Link"
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
   },
   {
    "label": "Transportation Order",
    "link_to": "Transportation Order",
    "link_type": "DocType",
-   "type": "Link"
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Cargo Registration",
+   "link_to": "Cargo Registration",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Dispatch and Trips",
+   "icon": "truck",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
+  },
+  {
+   "label": "Trips",
+   "link_to": "Trips",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Manifest",
+   "link_to": "Manifest",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Round Trip",
+   "link_to": "Round Trip",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trip Breakdown",
+   "link_to": "Trip Breakdown",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Fuel and Payments",
+   "icon": "receipt-text",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
   },
   {
    "label": "Fuel Requests",
    "link_to": "Fuel Requests",
    "link_type": "DocType",
-   "type": "Link"
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
   },
   {
    "label": "Requested Payment",
    "link_to": "Requested Payment",
    "link_type": "DocType",
-   "type": "Link"
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
   },
   {
-   "label": "Tyre Management",
-   "link_to": "Tyre Management",
-   "link_type": "Workspace",
-   "type": "Link"
+   "label": "Fleet and Inspections",
+   "icon": "clipboard-check",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
+  },
+  {
+   "label": "Truck",
+   "link_to": "Truck",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trailers",
+   "link_to": "Trailers",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Truck Driver",
+   "link_to": "Truck Driver",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Truck and Trailer Inspection",
+   "link_to": "Truck and Trailer Inspection",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Truck Log",
+   "link_to": "Truck Log",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
   },
   {
    "label": "Reports",
+   "icon": "chart-column",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
+  },
+  {
+   "label": "Trips Report",
    "link_to": "Trips Report",
    "link_type": "Report",
-   "type": "Link"
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trip Report and Expenses",
+   "link_to": "Trip Report and Expenses",
+   "link_type": "Report",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Fuel Expense By Trip",
+   "link_to": "Fuel Expense By Trip",
+   "link_type": "Report",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Setup",
+   "icon": "settings",
+   "type": "Section Break",
+   "link_type": "DocType",
+   "indent": 1,
+   "collapsible": 1,
+   "keep_closed": 1
   },
   {
    "label": "Transport Settings",
    "link_to": "Transport Settings",
    "link_type": "DocType",
-   "type": "Link"
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trip Routes",
+   "link_to": "Trip Routes",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trip Locations",
+   "link_to": "Trip Locations",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Trip Locations Type",
+   "link_to": "Trip Locations Type",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Cargo Types",
+   "link_to": "Cargo Types",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Fuel UOM",
+   "link_to": "Fuel UOM",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Fixed Expenses",
+   "link_to": "Fixed Expenses",
+   "link_type": "DocType",
+   "type": "Link",
+   "child": 1,
+   "indent": 0,
+   "collapsible": 1
+  },
+  {
+   "label": "Tyre Management",
+   "link_to": "Tyre Management",
+   "link_type": "Workspace",
+   "type": "Link",
+   "child": 0,
+   "indent": 0,
+   "collapsible": 1,
+   "icon": "circle-dot"
   }
  ],
  "doctype": "Workspace Sidebar"
