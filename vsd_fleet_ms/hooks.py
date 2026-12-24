@@ -7,6 +7,20 @@ app_description = "Fleet Management System"
 app_email = "info@vvsdtz.com"
 app_license = "MIT"
 
+app_logo_url = "/assets/vsd_fleet_ms/images/fleet-ms.png"
+app_home = "/desk/fleet-ms"
+
+add_to_apps_screen = [
+	{
+		"name": app_name,
+		"logo": app_logo_url,
+		"title": "Fleet MS",
+		"route": app_home,
+	},
+]
+
+app_include_icons = ["/assets/vsd_fleet_ms/images/fleet-ms-icons.svg"]
+
 # Includes in <head>
 # ------------------
 

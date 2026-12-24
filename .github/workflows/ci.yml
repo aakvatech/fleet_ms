@@ -27,7 +27,7 @@ jobs:
 
     services:
       mariadb:
-        image: mariadb:10.6
+        image: ${{ contains(fromJSON('["version-16", "version-16-hotfix"]'), github.base_ref || github.ref_name) && 'mariadb:11.8' || 'mariadb:10.6' }}
         env:
           MYSQL_ROOT_PASSWORD: root
         ports:
@@ -57,18 +57,26 @@ jobs:
             echo "FRAPPE_BRANCH=version-15" >> "$GITHUB_ENV"
           fi
 
+          if [[ "$REF_NAME" == "version-16" || "$REF_NAME" == "version-16-hotfix" ]]; then
+            echo "PYTHON_VERSION=3.14" >> "$GITHUB_ENV"
+            echo "NODE_VERSION=24" >> "$GITHUB_ENV"
+          else
+            echo "PYTHON_VERSION=3.10" >> "$GITHUB_ENV"
+            echo "NODE_VERSION=18" >> "$GITHUB_ENV"
+          fi
+
       - name: Install MariaDB client
         run: sudo apt-get update && sudo apt-get -y install mariadb-client
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: ${{ env.NODE_VERSION }}
           check-latest: true
 
       - name: Check for valid Python & Merge Conflicts
@@ -108,8 +116,8 @@ jobs:
         run: |
           pip install frappe-bench
           bench init --skip-redis-config-generation --skip-assets --frappe-branch "$FRAPPE_BRANCH" --python "$(which python)" ~/frappe-bench
-          mysql --host 127.0.0.1 --port 3306 -u root -proot -e "SET GLOBAL character_set_server = 'utf8mb4'"
-          mysql --host 127.0.0.1 --port 3306 -u root -proot -e "SET GLOBAL collation_server = 'utf8mb4_unicode_ci'"
+          docker exec "${{ job.services.mariadb.id }}" mariadb --protocol=socket -u root -proot -e "SET GLOBAL character_set_server = 'utf8mb4'"
+          docker exec "${{ job.services.mariadb.id }}" mariadb --protocol=socket -u root -proot -e "SET GLOBAL collation_server = 'utf8mb4_unicode_ci'"
 
       - name: Install Apps
         working-directory: /home/runner/frappe-bench
