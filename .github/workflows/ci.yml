@@ -57,18 +57,26 @@ jobs:
             echo "FRAPPE_BRANCH=version-15" >> "$GITHUB_ENV"
           fi
 
+          if [[ "$REF_NAME" == "version-16" || "$REF_NAME" == "version-16-hotfix" ]]; then
+            echo "PYTHON_VERSION=3.14" >> "$GITHUB_ENV"
+            echo "NODE_VERSION=24" >> "$GITHUB_ENV"
+          else
+            echo "PYTHON_VERSION=3.10" >> "$GITHUB_ENV"
+            echo "NODE_VERSION=18" >> "$GITHUB_ENV"
+          fi
+
       - name: Install MariaDB client
         run: sudo apt-get update && sudo apt-get -y install mariadb-client
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: ${{ env.NODE_VERSION }}
           check-latest: true
 
       - name: Check for valid Python & Merge Conflicts
